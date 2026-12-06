@@ -4,7 +4,7 @@
 
 #include "../../Common.h"
 
-enum WeatherSensor: uint8_t {WS_NONE, WS_BMP280, WS_BME280};
+enum WeatherSensor: uint8_t {WS_NONE, WS_BMP280, WS_BME280, WS_SHT4X};
 
 class Weather {
   public:

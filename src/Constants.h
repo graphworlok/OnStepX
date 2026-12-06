@@ -56,7 +56,11 @@
 #define BMP280_0x77                 4      // BMP280 on I2C (at address 0x77)
 #define BMP280_0x76                 5      // BMP280 on I2C (at address 0x76)
 #define BMP280_SPI                  6      // BMP280 on SPI (default CS)
-#define WEATHER_LAST                6
+#define SHT4X                       7      // Sensirion SHT40/41/45 on I2C (at default address 0x44), temperature and humidity
+#define SHT41                       7      // as above
+#define SHT4X_0x44                  7      // as above
+#define SHT4X_0x45                  8      // Sensirion SHT4x "B" variant on I2C (at address 0x45)
+#define WEATHER_LAST                8
 
 // STEP WAVE FORM
 #define STEP_WAVE_FORM_FIRST        1
