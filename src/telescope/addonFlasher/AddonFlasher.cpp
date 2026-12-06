@@ -7,7 +7,7 @@
 
 #if SERIAL_PASSTHROUGH == HardSerial
 #define SERIAL_PASSTHROUGH_RXTX_SET
-extern HardwareSerial HWSerialB;
+extern HardSerialClass HWSerialB;
 #undef SERIAL_PASSTHROUGH
 #define SERIAL_PASSTHROUGH HWSerialB
 #endif

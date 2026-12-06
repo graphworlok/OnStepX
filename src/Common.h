@@ -17,6 +17,14 @@
 #endif
 
 #include "HAL/HAL.h"
+
+#ifndef HardSerialClass
+  #if defined(ARDUINO_ARCH_STM32) && defined(__COMPAT_H__)
+    #define HardSerialClass Uart
+  #else
+    #define HardSerialClass HardwareSerial
+  #endif
+#endif
 #include "lib/Macros.h"
 #include "pinmaps/Models.h"
 #include "lib/debug/Debug.h"

@@ -7,21 +7,21 @@ uint16_t SerialWrapper::wrapperChannels = 0;
 
 #if SERIAL_A == HardSerial
   #undef SERIAL_A
-  HardwareSerial HWSerialA(SERIAL_A_RX, SERIAL_A_TX);
+  HardSerialClass HWSerialA(SERIAL_A_RX, SERIAL_A_TX);
   #define SERIAL_A HWSerialA
   #define SERIAL_A_RXTX_SET
 #endif
 
 #if SERIAL_B == HardSerial
   #undef SERIAL_B
-  HardwareSerial HWSerialB(SERIAL_B_RX, SERIAL_B_TX);
+  HardSerialClass HWSerialB(SERIAL_B_RX, SERIAL_B_TX);
   #define SERIAL_B HWSerialB
   #define SERIAL_B_RXTX_SET
 #endif
 
 #if SERIAL_C == HardSerial
   #undef SERIAL_C
-  HardwareSerial HWSerialC(SERIAL_C_RX, SERIAL_C_TX);
+  HardSerialClass HWSerialC(SERIAL_C_RX, SERIAL_C_TX);
   #define SERIAL_C HWSerialC
   #define SERIAL_C_RXTX_SET
 #endif
