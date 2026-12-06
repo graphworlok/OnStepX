@@ -75,6 +75,10 @@
   #define PINMAP_STR "BTT OCTOPUS PRO v1.1"
   #include "Pins.OctopusPro.h"
 #endif
+#if PINMAP == BTT_OCTOPUS
+  #define PINMAP_STR "BTT OCTOPUS v1.1"
+  #include "Pins.Octopus.h"
+#endif
 #if PINMAP == JTWSTM
   #define PINMAP_STR "JTWSTM v2.1"
   #include "Pins.JTWPCB2.h"
